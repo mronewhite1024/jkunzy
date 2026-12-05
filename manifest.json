@@ -1,0 +1,30 @@
+{
+  "id": "jkunzy",
+  "name": "jkun影视",
+  "version": "1.0.1",
+  "description": "jkun影视（原jkun资源站）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 主备域名自动切换 · 片头去广告",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "jkunzy.com",
+    "www.jkunzy.com",
+    "jkunzyapi.com",
+    "jkunzy.xyz",
+    "jkunzy.cc",
+    "jkunzy.vip",
+    "jkunzy.top",
+    "jkunjiexi.com",
+    "sryndbsfvd.com",
+    "jkuntubrwjbe.com",
+    "*.jkunzy.com",
+    "*.jkunzyapi.com",
+    "*.jkuntubrwjbe.com",
+    "*.sryndbsfvd.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://jkunzy.com",
+  "allowEmptyCatalog": true
+}
